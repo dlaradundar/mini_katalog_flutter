@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "AirPods Pro (2nd Gen)",
+    "subtitle": "Adaptive Audio",
+    "price": 249,
+    "category": "Audio",
+    "iconKey": "airpods_pro",
+    "gradientStart": "#F5F5F7",
+    "gradientEnd": "#E5E5EA",
+    "description": "Rebuilt from the sound up. AirPods Pro (2nd generation) feature up to 2x more Active Noise Cancellation, Adaptive Audio that dynamically blends Transparency and Noise Cancellation, and Personalized Spatial Audio with dynamic head tracking.",
+    "specifications": {
+      "CHIP": "Apple H2",
+      "BATTERY": "Up to 6 hrs",
+      "CHARGING": "USB-C MagSafe"
+    }
+  },
+  {
+    "id": 2,
+    "name": "AirPods Max",
+    "subtitle": "Sound focused",
+    "price": 549,
+    "category": "Audio",
+    "iconKey": "airpods_max",
+    "gradientStart": "#EEF2F7",
+    "gradientEnd": "#D9E2EC",
+    "description": "AirPods Max combine high-fidelity audio with industry-leading Active Noise Cancellation to deliver an unparalleled listening experience. Custom-built drivers, memory foam ear cushions, and an anodized aluminum cup design create pure acoustic immersion.",
+    "specifications": {
+      "DRIVER": "40mm Dynamic",
+      "AUDIO": "Spatial Audio",
+      "COLORS": "5 colors"
+    }
+  },
+  {
+    "id": 3,
+    "name": "HomePod",
+    "subtitle": "Profound sound",
+    "price": 299,
+    "category": "Audio",
+    "iconKey": "homepod",
+    "gradientStart": "#2C2C2E",
+    "gradientEnd": "#1C1C1E",
+    "description": "HomePod is a powerhouse of a speaker. Apple-engineered audio technology and advanced software deliver high-fidelity sound throughout the room. It intelligently adapts to whatever it is playing and wherever it is placed.",
+    "specifications": {
+      "HEIGHT": "6.6 inches",
+      "AUDIO": "Room-sensing",
+      "COLORS": "2 colors"
+    }
+  },
+  {
+    "id": 4,
+    "name": "HomePod Mini",
+    "subtitle": "Color pop",
+    "price": 99,
+    "category": "Audio",
+    "iconKey": "homepod_mini",
+    "gradientStart": "#FFF0EA",
+    "gradientEnd": "#FDE1D3",
+    "description": "The HomePod Mini is jam-packed with innovation, delivering unexpectedly big sound for a speaker of its size. At just 3.3 inches tall, it takes up almost no space but fills the entire room with rich 360-degree audio. Bring your iPhone close to hand off music effortlessly.",
+    "specifications": {
+      "SIZE": "3.3 inches",
+      "AUDIO": "360-degree",
+      "COLORS": "5 colors"
+    }
+  },
+  {
+    "id": 5,
+    "name": "iPhone 15 Pro",
+    "subtitle": "Titanium. So strong.",
+    "price": 999,
+    "category": "iPhone",
+    "iconKey": "iphone",
+    "gradientStart": "#F2F2F4",
+    "gradientEnd": "#E0E0E5",
+    "description": "Forged in aerospace-grade titanium with a textured matte glass back. Powered by the A17 Pro chip for next-level performance, a customizable Action button, and the most powerful iPhone pro camera system with a 48MP Main camera.",
+    "specifications": {
+      "CHIP": "A17 Pro",
+      "DISPLAY": "6.1-inch OLED",
+      "BODY": "Titanium"
+    }
+  },
+  {
+    "id": 6,
+    "name": "MacBook Pro 14\"",
+    "subtitle": "Mind-blowing. Head-turning.",
+    "price": 1599,
+    "category": "Mac",
+    "iconKey": "macbook",
+    "gradientStart": "#EAECEF",
+    "gradientEnd": "#D5D9E0",
+    "description": "MacBook Pro blasts forward with the M3 family of chips. Built on 3-nanometer technology, it delivers phenomenal single-threaded speed, a stunning Liquid Retina XDR display with 1000 nits sustained brightness, and up to 22 hours of battery life.",
+    "specifications": {
+      "CHIP": "Apple M3",
+      "DISPLAY": "14.2\" XDR",
+      "BATTERY": "Up to 22 hrs"
+    }
+  },
+  {
+    "id": 7,
+    "name": "iPad Air",
+    "subtitle": "Light. Bright. Full of might.",
+    "price": 599,
+    "category": "iPad",
+    "iconKey": "ipad",
+    "gradientStart": "#EFF4FA",
+    "gradientEnd": "#DCE7F5",
+    "description": "Supercharged by the Apple M2 chip, iPad Air features an immersive Liquid Retina display, landscape 12MP Ultra Wide front camera with Center Stage, and ultra-fast Wi-Fi 6E so you can create, learn, and game from anywhere.",
+    "specifications": {
+      "CHIP": "Apple M2",
+      "DISPLAY": "11-inch Liquid",
+      "COLORS": "4 colors"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Apple Watch Ultra 2",
+    "subtitle": "Next-level adventure.",
+    "price": 799,
+    "category": "Watch",
+    "iconKey": "watch",
+    "gradientStart": "#F6F3EE",
+    "gradientEnd": "#E8E1D5",
+    "description": "The most rugged and capable Apple Watch ever, built for endurance athletes, outdoor explorers, and water sports enthusiasts. Features a 3000-nit Retina display, precision dual-frequency GPS, and the S9 SiP with Double Tap gesture.",
+    "specifications": {
+      "CASE": "49mm Titanium",
+      "BATTERY": "Up to 36 hrs",
+      "DEPTH": "100m Water"
+    }
+  }
+]
